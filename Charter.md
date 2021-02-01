@@ -14,6 +14,7 @@ Due to a misunderstanding of what was due as of January 31, some rolls remain fl
 * In charge of UI (Parts 1 - 4): David McDonald (subject to change)
 * In charge of requirements (Parts 1 and 2): Steven Yerken (subject to change)
 * In charge of build (Parts 2 - 4)
+* Responsible for taking notes during meeting.
 
 # Communication Methods
 We need further input on this matter in order to best accommodate everyone's schedule.
