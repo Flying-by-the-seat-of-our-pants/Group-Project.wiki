@@ -21,5 +21,6 @@ We need further input on this matter in order to best accommodate everyone's sch
 As of now, the communication we have in place consists of:
 * Group email.
 * Team Discord Server.
+* Group text for more immediate matters.
 In the near future:
 Zoom meetings. Weeknight evenings after 8:15 work for Dave and Steven. These could be conducted up to two times per week. It may be fine to keep it to one if Discord works as supplementary communication.
