@@ -8,8 +8,8 @@ Due to a misunderstanding of what was due as of January 31, some rolls remain fl
 * Team leader (Parts 1-4: TBD
 * In charge of Git (Parts 2-4): David McDonald (subject to change)
 * In charge of design (Part 2): Steven Yerken (subject to change)
-* In charge of development (Parts 3 - 4)
-* In charge of testing (Parts 2 - 4)
+* In charge of development (Parts 3 - 4): Grant Madson (subject to change)
+* In charge of testing (Parts 2 - 4): Grant Madson (subject to change)
 * In charge of deployment (Part 4)
 * In charge of UI (Parts 1 - 4): David McDonald (subject to change)
 * In charge of requirements (Parts 1 and 2): Steven Yerken (subject to change)
