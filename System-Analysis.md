@@ -1,4 +1,6 @@
 To document use cases and use case diagram. 
+***
+Use Case: 2263-01
 
 |     	| Action   performed by User1 	|     	| Response from   the system                                                                                                                          	|
 |:---:	|-----------------------------	|:---:	|-----------------------------------------------------------------------------------------------------------------------------------------------------	|
@@ -8,3 +10,5 @@ To document use cases and use case diagram.
 |     	|                             	| 4.) 	| Verifies   info. If email <br>     already in use, displays <br>     error msg. Else, goes to <br>     login page and displays <br>     login form. 	|
 | 5.) 	| Enters requested   info.    	|     	|                                                                                                                                                     	|
 |     	|                             	| 6.) 	| Verifies   info. If incorrect,<br>     displays error msg. Else,<br>     goes to main page.                                                         	|
+
+***
