@@ -41,6 +41,8 @@ c.	due date
 ***
 
 ***
+Use Cases:
+
 Use Case: 2263-01 User1 registers with the platform.
 
 |     	| Action   performed by User1 	|     	| Response from   the system                                                                                                                          	|
