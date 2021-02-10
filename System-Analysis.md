@@ -7,16 +7,16 @@ Actors on the system include: Admin, User1, User2
 3.	User1 -> Logout
 4.	User1 -> Creates task with a name, priority, description, due date(default is today), a label(from a set?) and assigns it to a list(or project)
 a.	Schedule the task for:
-  i.	A specific date
-  ii.	The following day(tomorrow)
-  iii.	The coming weekend
-  iv.	One week later
-  v.	Or remove the date completely
+    i.	A specific date
+    ii.	The following day(tomorrow)
+    iii.	The coming weekend
+    iv.	One week later
+    v.	Or remove the date completely
 b.	Set the priority for:
-  i.	Highest
-  ii.	High
-  iii.	Medium
-  iv.	Low
+    i.	Highest
+    ii.	High
+    iii.	Medium
+    iv.	Low
 5.	User1 -> Creates a subtask for previously set task.
 6.	User1 -> Creates a sublist/project of an existing list. (Forming a tree)
 7.	User1 -> Attempts to edit User2’s list. (not allowed)
@@ -84,7 +84,7 @@ b.   Set the priority for:
 |:---:	|---------------------------------------	|-----	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | 1.) 	| From   Homepage, clicks "Create Task" 	|     	|                                                                                                                                                                                       	|
 |     	|                                       	| 2.) 	| Loads   table with choices for Name; Priority <br>(From Dropdown) options = Highest, High, Medium,<br>Low; Description(textbox); Due date (default = <br>today); Label (From a set);  	|
-| 3.) 	| User1 inputs all   relevent data.     	|     	|                                                                                                                                                                                       	|
+| 3.) 	| User1 inputs all   relevant data.     	|     	|                                                                                                                                                                                       	|
 |     	|                                       	| 4.) 	| Checks   User1 input for validity and completeness<br>if not valid, gives error message and highlights<br>issue for user to retry. If valid, creates task                             	|
 |     	|                                       	| 5.) 	| AND assigns it to   list given by user.                                                                                                                                               	|
 |     	|                                       	| 6.) 	| Presents   new list view with new task. Edit <br>button presented as well.                                                                                                            	|
