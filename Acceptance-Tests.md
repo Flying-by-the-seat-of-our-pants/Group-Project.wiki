@@ -13,9 +13,9 @@ The next step after writing your use case is to determine how you will know that
 
 You then construct a series of these GIVEN-WHEN-THEN statements, for example:
 
-**GIVEN:** A starting balance of $200
-**WHEN:** User attempts to withdraw $20
-**THEN:** Machine outputs $20 and the user's balance is updated to $180
+**GIVEN:** A starting balance of $200<br>
+**WHEN:** User attempts to withdraw $20<br>
+**THEN:** Machine outputs $20 and the user's balance is updated to $180<br>
 
 Thus, you will need to construct several examples for each use case, including for those cases when exceptions or conditions other than the main flow of the use case can occur.
 
@@ -29,69 +29,69 @@ Acceptance tests, sub divided by use case and denoted with unique ID same as use
 
 Use Case: 2263-01 User1 registers with the platform.
 
-**GIVEN:** User has existing account.
-**WHEN:** User tries to re-register with the same email.
-**THEN:** User receives error message and sent to login.
+**GIVEN:** User has existing account.<br>
+**WHEN:** User tries to re-register with the same email.<br>
+**THEN:** User receives error message and sent to login.<br>
 
-**GIVEN:** User has no existing account.
-**WHEN:** User attempts registration and enters proper information.
-**THEN:** Site changes to User Login page.
+**GIVEN:** User has no existing account.<br>
+**WHEN:** User attempts registration and enters proper information.<br>
+**THEN:** Site changes to User Login page.<br>
 
-**GIVEN:** User has no existing account.
-**WHEN:** User attempts registration and enters improper information.
-**THEN:** Error message displayed and Site returns to form.
+**GIVEN:** User has no existing account.<br>
+**WHEN:** User attempts registration and enters improper information.<br>
+**THEN:** Error message displayed and Site returns to form.<br>
 
 ***
 
 Use Case: 2263-04 User1 creates task with a name, priority, description, due date(default is today), a label(from a set?) and assigns it to a list(or project)
 
-**GIVEN:** User wishes to create task.
-**WHEN:** User fills out form correctly with all required info.
-**THEN:** List is displayed with new task included along with edit button.
+**GIVEN:** User wishes to create task.<br>
+**WHEN:** User fills out form correctly with all required info.<br>
+**THEN:** List is displayed with new task included along with edit button.<br>
 
-**GIVEN:** User wishes to create task.
-**WHEN:** User fills out form incorrectly with missing required info.
-**THEN:** Error message is displayed and User is sent back to info input.
+**GIVEN:** User wishes to create task.<br>
+**WHEN:** User fills out form incorrectly with missing required info.<br>
+**THEN:** Error message is displayed and User is sent back to info input.<br>
 
 ***
 
 Use Case: 2263-07 User1 creates a new list or project.
 
-**GIVEN:** User wishes to create new list.
-**WHEN:** User enters name for new list and clicks "Create".
-**THEN:** Site changes to inside new empty list with option to "Add Task".
+**GIVEN:** User wishes to create new list.<br>
+**WHEN:** User enters name for new list and clicks "Create".<br>
+**THEN:** Site changes to inside new empty list with option to "Add Task".<br>
 
-**GIVEN:** User wishes to create new list.
-**WHEN:** User does not enter name and hits "Create".
-**THEN:** Error message is displayed and user remains at Create list name input.
+**GIVEN:** User wishes to create new list.<br>
+**WHEN:** User does not enter name and hits "Create".<br>
+**THEN:** Error message is displayed and user remains at Create list name input.<br>
 
-**GIVEN:** User wishes to create new list.
-**WHEN:** User does not enter name and hits "Cancel".
-**THEN:** Site changes back to User Homepage.
+**GIVEN:** User wishes to create new list.<br>
+**WHEN:** User does not enter name and hits "Cancel".<br>
+**THEN:** Site changes back to User Homepage.<br>
 
 ***
 
 Use Case: 2263-10  User1 moves item from one section in a list to another.
 
-**GIVEN:** User is in list and wishes to move an item from one section to another.
-**WHEN:** User follows prompts correctly.
-**THEN:** Item is moved to new list and site changes to that location. 
+**GIVEN:** User is in list and wishes to move an item from one section to another.<br>
+**WHEN:** User follows prompts correctly.<br>
+**THEN:** Item is moved to new list and site changes to that location. <br>
 
-**GIVEN:** User is in list and wishes to move an item from one section to another.
-**WHEN:** User follows prompts correctly, when presented with confirmation, selects "NO". 
-**THEN:** Site changes to starting list location with no changes made.. 
+**GIVEN:** User is in list and wishes to move an item from one section to another.<br>
+**WHEN:** User follows prompts correctly, when presented with confirmation, selects "NO". <br>
+**THEN:** Site changes to starting list location with no changes made.. <br>
 
 ***
 
 Use Case: 2263-13 Admin login.
 
-**GIVEN:** Admin has account.
-**WHEN:** Admin enters login information correctly.
-**THEN:** Site changes to Admin Homepage.
+**GIVEN:** Admin has account.<br>
+**WHEN:** Admin enters login information correctly.<br>
+**THEN:** Site changes to Admin Homepage.<br>
 
-**GIVEN:** Admin has account.
-**WHEN:** Admin enters login information incorrectly.
-**THEN:** Error message is displayed and site remains at login. 
+**GIVEN:** Admin has account.<br>
+**WHEN:** Admin enters login information incorrectly.<br>
+**THEN:** Error message is displayed and site remains at login. <br>
 
 (Is email recovery an option here?)
 
@@ -107,8 +107,8 @@ b.   priority
 
 c.   due date
 
-**GIVEN:** User has existing non-empty list.
-**WHEN:** User follows prompts correctly.
-**THEN:** List is filtered/sorted by user choices and Site reloads to new sorted list.
+**GIVEN:** User has existing non-empty list.<br>
+**WHEN:** User follows prompts correctly.<br>
+**THEN:** List is filtered/sorted by user choices and Site reloads to new sorted list.<br>
 
 ***
