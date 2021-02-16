@@ -88,3 +88,60 @@ b.   Set the priority for:
 |     	|                                       	| 4.) 	| Checks   User1 input for validity and completeness<br>if not valid, gives error message and highlights<br>issue for user to retry. If valid, creates task                             	|
 |     	|                                       	| 5.) 	| AND assigns it to   list given by user.                                                                                                                                               	|
 |     	|                                       	| 6.) 	| Presents   new list view with new task. Edit <br>button presented as well.                                                                                                            	|
+
+***
+
+Use Case: 2263-07   User1 creates a new list or project.
+
+|     	| Action   performed by User1                	|     	| Response from   the system                                                                                  	|
+|:---:	|--------------------------------------------	|-----	|-------------------------------------------------------------------------------------------------------------	|
+| 1.) 	| From homepage, clicks   "Create New List". 	|     	|                                                                                                             	|
+|     	|                                            	| 2.) 	| Loads   table with space to name new list and a<br>     "Create" or "Cancel" button.                        	|
+| 3.) 	| Enters name and hits   "Create" button.    	|     	|                                                                                                             	|
+|     	|                                            	| 4.) 	| Checks   name != null. Creates new empty list, <br>     changes to inside list with options to "add task".  	|
+
+***
+
+Use Case: 2263-10 User1 moves item from one section in a list to another.
+
+|     	| Action   performed by User1                                                                                                  	|      	| Response from   the system                                                                                	|
+|:---:	|------------------------------------------------------------------------------------------------------------------------------	|------	|-----------------------------------------------------------------------------------------------------------	|
+| 1.) 	| Starting   in list to be altered. User1 navigates to <br>     section, locates item to be moved and selects <br>     item.   	|      	|                                                                                                           	|
+|     	|                                                                                                                              	|  2.) 	| Loads table with   options to edit, delete or move.                                                       	|
+| 3.) 	| Selects option to   move item.                                                                                               	|      	|                                                                                                           	|
+|     	|                                                                                                                              	|  4.) 	| Dropdown   menu appears with options for <br>     different lists to move it to.                          	|
+| 5.) 	| Selects the current   list.                                                                                                  	|      	|                                                                                                           	|
+|     	|                                                                                                                              	| 6.)  	| Subsequent   dropdown menu appears with <br>     different sections available to move to.                 	|
+| 7.) 	| Selects location to   move item to.                                                                                          	|      	|                                                                                                           	|
+|     	|                                                                                                                              	|  8.) 	| Presents   the move about to be performed with<br>     verification request: "Is this correct? YES or NO" 	|
+| 9.) 	| Confirms move by   clicking YES.                                                                                             	|      	|                                                                                                           	|
+|     	|                                                                                                                              	| 10.) 	| Moves   the item to new section and changes <br>     to that location.                                    	|
+
+***
+
+Use Case: 2263-13 Admin login.
+
+|     	| Action   performed by User1             	|     	| Response from   the system                                                                                                      	|
+|:---:	|-----------------------------------------	|-----	|---------------------------------------------------------------------------------------------------------------------------------	|
+| 1.) 	| From Homepage, Clicks   "Login" button. 	|     	|                                                                                                                                 	|
+|     	|                                         	| 2.) 	| Displays   box requesting "Username" and <br>     "Password".                                                                    	|
+| 3.) 	| Enters Username and   Password          	|     	|                                                                                                                                 	|
+|     	|                                         	| 4.) 	| Checks   info for validity. If valid, continues to step <br>     5, else returns to step 2 and presents error <br>     message. 	|
+|     	|                                         	| 5.) 	| Changes to Admin   users Homepage.                                                                                              	|
+
+***
+
+Use Case: 2263-16 User1 filters or sorts list by:
+
+a.   labels (user-created tags associated with items)
+
+b.   priority
+
+c.   due date
+
+|     	| Action   performed by User1                                                     	|     	| Response from   the system                                                                                   	|
+|:---:	|---------------------------------------------------------------------------------	|-----	|--------------------------------------------------------------------------------------------------------------	|
+| 1.) 	| Starting in list to be   filtered/sorted. Selects<br>     "Filter/Sort" button. 	|     	|                                                                                                              	|
+|     	|                                                                                 	| 2.) 	| Presented with drop down choices   to filter/<br>      sort by: Labels, Priority, Due Date.                  	|
+| 3.) 	| Selects method which to filter/sort by.                                         	|     	|                                                                                                              	|
+|     	|                                                                                 	| 4.) 	| Filters/sorts list by given   parameter and changes <br>     screen to reflect the new filtered/sorted list. 	|
