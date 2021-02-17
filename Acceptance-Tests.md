@@ -43,6 +43,19 @@ Use Case: 2263-01 User1 registers with the platform.
 
 ***
 
+Use Case: 2263-02 User logs in
+
+**GIVEN:** User has existing account.<br>
+**WHEN:** User attempts login and enters proper information.<br>
+**THEN:** Site changes to User Home page.<br>
+
+**GIVEN:** User has existing account.<br>
+**WHEN:** User attempts login and enters improper information.<br>
+**THEN:** An error is displayed.<br>
+**ANDTHEN:** User is asked to try again.<br>
+
+***
+
 Use Case: 2263-04 User1 creates task with a name, priority, description, due date(default is today), a label(from a set?) and assigns it to a list(or project)
 
 **GIVEN:** User wishes to create task.<br>
@@ -52,6 +65,19 @@ Use Case: 2263-04 User1 creates task with a name, priority, description, due dat
 **GIVEN:** User wishes to create task.<br>
 **WHEN:** User fills out form incorrectly with missing required info.<br>
 **THEN:** Error message is displayed and User is sent back to info input.<br>
+
+***
+
+Use Case: 2263-05 User adds a subtask
+
+**GIVEN:** User wants to add a new subtask.<br>
+**WHEN:** User clicks NewSubtask and enters information.<br>
+**THEN:** The task is added.<br>
+
+**GIVEN:** User wants to add a new subtask.<br>
+**WHEN:** User clicks NewSubtask and enters information.<br>
+**THEN:** The user cancels the request.<br>
+**ANDTHEN:** The subtask is not created.<br>
 
 ***
 
@@ -71,6 +97,19 @@ Use Case: 2263-07 User1 creates a new list or project.
 
 ***
 
+Use Case: 2263-08 User adds a comment
+
+**GIVEN:** User wants to add a new comment.<br>
+**WHEN:** User clicks NewComment and enters information.<br>
+**THEN:** The comment is added.<br>
+
+**GIVEN:** User wants to add a new comment.<br>
+**WHEN:** User clicks NewComment and exceeds the specified length of the comment box.<br>
+**THEN:** The comment is  not added.<br>
+**ANDTHEN:** The user is informed the comment was too long.<br>
+
+***
+
 Use Case: 2263-10  User1 moves item from one section in a list to another.
 
 **GIVEN:** User is in list and wishes to move an item from one section to another.<br>
@@ -80,6 +119,22 @@ Use Case: 2263-10  User1 moves item from one section in a list to another.
 **GIVEN:** User is in list and wishes to move an item from one section to another.<br>
 **WHEN:** User follows prompts correctly, when presented with confirmation, selects "NO". <br>
 **THEN:** Site changes to starting list location with no changes made.. <br>
+
+***
+
+Use Case: 2263-11 User archives a list
+
+**GIVEN:** User wants to archive a list.<br>
+**WHEN:** User clicks archive.<br>
+**THEN:** The system seeks confirmation.<br>
+**ANDTHEN:** The user confirms.<br>
+**ANDTHEN:** The list is archived.<br>
+
+**GIVEN:** User wants to archive a list.<br>
+**WHEN:** User clicks archive.<br>
+**THEN:** The system seeks confirmation.<br>
+**ANDTHEN:** The user cancels.<br>
+**ANDTHEN:** The list is not archived.<br>
 
 ***
 
@@ -96,6 +151,22 @@ Use Case: 2263-13 Admin login.
 (Is email recovery an option here?)
 
 (Should account be locked after number of tries?)
+
+***
+
+Use Case: 2263-14 User requests password reset
+
+**GIVEN:** User wants to reset password.<br>
+**WHEN:** User clicks ResetPassword.<br>
+**THEN:** The system asks for username and associated information.<br>
+**ANDWHEN:** The system verifies information provided.<br>
+**ANDTHEN:** The system Admin resets the password.<br>
+
+**GIVEN:** User wants to reset password.<br>
+**WHEN:** User clicks ResetPassword.<br>
+**THEN:** The system asks for username and associated information.<br>
+**ANDWHEN:** The system rejects information provided.<br>
+**ANDTHEN:** The system Admin refuses to reset the password.<br>
 
 ***
 
