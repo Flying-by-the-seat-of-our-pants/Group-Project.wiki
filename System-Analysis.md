@@ -56,6 +56,16 @@ Use Case: 2263-01 User1 registers with the platform.
 
 ***
 
+| Use Case: 2263-02 User logs in. |                                                                                                                         |   |   |   |
+|---------------------------------|-------------------------------------------------------------------------------------------------------------------------|---|---|---|
+| Action Performed by User1       | Response from the system                                                                                                |   |   |   |
+| 1. ) Clicks [Login] button      |                                                                                                                         |   |   |   |
+|                                 | 2.) Requests user name and password                                                                                     |   |   |   |
+| 3.) Enters requested info.      |                                                                                                                         |   |   |   |
+|                                 | 4.) Verifies info. If incorrect, alerts the user, and requests correct   info, else logs in and displays the main page. |   |   |   |
+
+***
+
 Use Case: 2263-04   User1 creates task with a name, priority, description, due date(default is today), a label(from a set?) and assigns it to a list(or project)
 
 a.   Schedule the task for:
