@@ -101,6 +101,16 @@ b.   Set the priority for:
 
 ***
 
+|   |   | Use Case: 2263-05 User creates a subtask.                                          |                                                      |   |
+|---|---|------------------------------------------------------------------------------------|------------------------------------------------------|---|
+|   |   | Action Performed by User1                                                          | Response from the system                             |   |
+|   |   | 1. ) Clicks   [NewTask] button [Defaults to subtask if clicked from within a task] |                                                      |   |
+|   |   |                                                                                    | 2.) Calls (Create Task) as outlined in 2263-04      |   |
+|   |   | 3.) Enters requested info.                                                         |                                                      |   |
+|   |   |                                                                                    | 4.) Saves task and returns user to task called from. |   |
+
+***
+
 Use Case: 2263-07   User1 creates a new list or project.
 
 |     	| Action   performed by User1                	|     	| Response from   the system                                                                                  	|
@@ -109,6 +119,16 @@ Use Case: 2263-07   User1 creates a new list or project.
 |     	|                                            	| 2.) 	| Loads   table with space to name new list and a<br>     "Create" or "Cancel" button.                        	|
 | 3.) 	| Enters name and hits   "Create" button.    	|     	|                                                                                                             	|
 |     	|                                            	| 4.) 	| Checks   name != null. Creates new empty list, <br>     changes to inside list with options to "add task".  	|
+
+***
+
+| Use Case: 2263-08 User creates a comment.                               |                                                                              |   |   |   |
+|-------------------------------------------------------------------------|------------------------------------------------------------------------------|---|---|---|
+| Action Performed by User1                                               | Response from the system                                                     |   |   |   |
+| 1. ) Clicks   [NewComment] button [Defaults to currently selected list] |                                                                              |   |   |   |
+|                                                                         | 2.) Calls (Create Comment) which requests the text of the comment           |   |   |   |
+| 3.) Enters requested info.                                              |                                                                              |   |   |   |
+|                                                                         | 4.) Appends comment to current list and returns user to list called   from. |   |   |   |
 
 ***
 
@@ -129,6 +149,16 @@ Use Case: 2263-10 User1 moves item from one section in a list to another.
 
 ***
 
+| Use Case: 2263-011 User archives a list.                             |                                                                                                    |   |   |   |
+|----------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|---|---|---|
+| Action Performed by User1                                            | Response from the system                                                                           |   |   |   |
+| 1. ) Clicks   [Archive] button [Defaults to currently selected list] |                                                                                                    |   |   |   |
+|                                                                      | 2.) Calls (Archive) which requests the user verify they really want to   archive the current list. |   |   |   |
+| 3.) Enters   confirmation or cancels request.                        |                                                                                                    |   |   |   |
+|                                                                      | 4.) Archives the list if User confirmed, or cancels if the user clicked   cancel.                  |   |   |   |
+
+***
+
 Use Case: 2263-13 Admin login.
 
 |     	| Action   performed by User1             	|     	| Response from   the system                                                                                                      	|
@@ -138,6 +168,18 @@ Use Case: 2263-13 Admin login.
 | 3.) 	| Enters Username and   Password          	|     	|                                                                                                                                 	|
 |     	|                                         	| 4.) 	| Checks   info for validity. If valid, continues to step <br>     5, else returns to step 2 and presents error <br>     message. 	|
 |     	|                                         	| 5.) 	| Changes to Admin   users Homepage.                                                                                              	|
+
+***
+
+| Use Case: 2263-014 Admin resets USER1 password. |                                                                                                                  |   |   |   |
+|-------------------------------------------------|------------------------------------------------------------------------------------------------------------------|---|---|---|
+| Action Performed by User1                       | Response from the system                                                                                         |   |   |   |
+| 1. ) Clicks   [PasswordReset] button            |                                                                                                                  |   |   |   |
+|                                                 | 2.) Calls (PasswordReset) which requests the Admin enter the account   information of the password reset request |   |   |   |
+| 3.) Enters requested info.                      |                                                                                                                  |   |   |   |
+|                                                 | 4.) Requests Admin confirm request                                                                               |   |   |   |
+| 5.) Enters   confirmation or cancels request.   |                                                                                                                  |   |   |   |
+|                                                 | 6.) Resets User password if Admin confirmed, or cancels if the user   clicked cancel.                            |   |   |   |
 
 ***
 
