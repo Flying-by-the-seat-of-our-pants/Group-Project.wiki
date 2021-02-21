@@ -1,1 +1,1 @@
-![LucidChart for use cases](https://imgur.com/a/UrXS4QP)
+![LucidChart for use cases](https://imgur.com/a/UrXS4QP.png)
