@@ -1,2 +1,2 @@
 Class Diagram Using Lucid Charts
-![UML Class Diagram](Flying-by-the-seat-of-our-pants/raw/Images/UML Class Diagram Tutorial for FlyingByTheSeatOfOurPants.jpg)
+![UML Class Diagram](https://raw.githubusercontent.com/Flying-by-the-seat-of-our-pants/Group-Project/main/Images/UML%20Class%20Diagram%20Tutorial%20for%20FlyingByTheSeatOfOurPants.png)
