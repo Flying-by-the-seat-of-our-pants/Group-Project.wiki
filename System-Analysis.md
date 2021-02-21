@@ -1,6 +1,6 @@
 To document use cases and use case diagram. 
 
-Actors on the system include: Admin, User1, User2
+Actors on the system include: Admin, User1
 
 1.	User1 -> Register
 2.	User1 -> Login
