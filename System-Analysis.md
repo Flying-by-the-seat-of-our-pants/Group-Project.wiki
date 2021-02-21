@@ -66,6 +66,14 @@ Use Case: 2263-01 User1 registers with the platform.
 
 ***
 
+| Use Case: 2263-03 User1 Logout. |                                    |     |                                                                                                                                |
+|---------------------------------|------------------------------------|-----|--------------------------------------------------------------------------------------------------------------------------------|
+|                                 | Action performed by User1          |     | Response from system                                                                                                           |
+| 1.)                             | From user options, clicks "Logout" |     |                                                                                                                                |
+|                                 |                                    | 2.) | Stops showing User1 data and requires login before showing it again. If already logged out, throws error. Allows login option. |
+
+***
+
 Use Case: 2263-04   User1 creates task with a name, priority, description, due date(default is today), a label(from a set?) and assigns it to a list(or project)
 
 a.   Schedule the task for:
@@ -111,6 +119,17 @@ b.   Set the priority for:
 
 ***
 
+| Use Case: 2263-06 User1 Creates a sublist/ project of an existing list (Forming a tree). |                                            |     |                                                                                                  |
+|------------------------------------------------------------------------------------------|--------------------------------------------|-----|--------------------------------------------------------------------------------------------------|
+|                                                                                          | Action performed by User1                  |     | Response from system                                                                             |
+| 1.)                                                                                      | Click on sublist button under another list |     |                                                                                                  |
+|                                                                                          |                                            | 2.) | Creates sublist and displays prompt for first task                                               |
+| 3.)                                                                                      | Enter task details                         |     |                                                                                                  |
+|                                                                                          |                                            | 4.) | Subtask is created and added to the list. Shows button allowing for another task to add to list. |
+
+
+***
+
 Use Case: 2263-07   User1 creates a new list or project.
 
 |     	| Action   performed by User1                	|     	| Response from   the system                                                                                  	|
@@ -129,6 +148,16 @@ Use Case: 2263-07   User1 creates a new list or project.
 |                                                                         | 2.) Calls (Create Comment) which requests the text of the comment           |   |   |   |
 | 3.) Enters requested info.                                              |                                                                              |   |   |   |
 |                                                                         | 4.) Appends comment to current list and returns user to list called   from. |   |   |   |
+
+***
+
+| Use Case: 2263-09 User1 divides list into sections, adds title and description to section |                                                |      |                                                                                                             |
+|-------------------------------------------------------------------------------------------|------------------------------------------------|------|-------------------------------------------------------------------------------------------------------------|
+|                                                                                           | Action performed by User1                      |      | Response from system                                                                                        |
+| 1.)                                                                                       | Presses button for making a new section.       |      |                                                                                                             |
+|                                                                                           |                                                | 2.)  | System creates new list and displays section. Asks for title, description, and for subtasks to be selected. |
+| 3.)                                                                                       | Adds title, description, and selects subtasks. |      |                                                                                                             |
+|                                                                                           |                                                | 4.)  | System stores information.                                                                                  |
 
 ***
 
@@ -159,6 +188,18 @@ Use Case: 2263-10 User1 moves item from one section in a list to another.
 
 ***
 
+| Use Case: 2263-12 User requests an archived list |                                                    |     |                                                                                    |
+|--------------------------------------------------|----------------------------------------------------|-----|------------------------------------------------------------------------------------|
+|                                                  | Action performed by User1                          |     | Response from system                                                               |
+| 1.)                                              | User requests to look at the archives              |     |                                                                                    |
+|                                                  |                                                    | 2.) | The system displays lists that were archived that the user has permissions to see. |
+| 3.)                                              | the user selects the list they would like to view. |     |                                                                                    |
+|                                                  |                                                    | 4.) | The system displays the contents of that list and allows for unarchiving           |
+| 5.)                                              | User requests to unarchive                         |     |                                                                                    |
+|                                                  |                                                    | 6.) | System moves list to active section and removes it from the archive.               |
+
+***
+
 Use Case: 2263-13 Admin login.
 
 |     	| Action   performed by User1             	|     	| Response from   the system                                                                                                      	|
@@ -180,6 +221,14 @@ Use Case: 2263-13 Admin login.
 |                                                 | 4.) Requests Admin confirm request                                                                               |   |   |   |
 | 5.) Enters   confirmation or cancels request.   |                                                                                                                  |   |   |   |
 |                                                 | 6.) Resets User password if Admin confirmed, or cancels if the user   clicked cancel.                            |   |   |   |
+
+***
+
+| Use Case: 2263-15 User1 searches |                                                              |     |                                                                                                                                                                           |
+|----------------------------------|--------------------------------------------------------------|-----|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|                                  | Action performed by User1                                    |     | Response from system                                                                                                                                                      |
+| 1.)                              | User selects search bar, types in a query, and presses enter |     |                                                                                                                                                                           |
+|                                  |                                                              | 2.) | Searches through that users lists and displays tasks, subtasks, lists, sections of tasks and lists, projects, and lables that match the query. Omits any completed tasks. |
 
 ***
 
