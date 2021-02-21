@@ -1,1 +1,1 @@
-!(image)[https://imgur.com/a/UrXS4QP.png]
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/UrXS4QP"  ><a href="//imgur.com/a/UrXS4QP">use case diagram</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
