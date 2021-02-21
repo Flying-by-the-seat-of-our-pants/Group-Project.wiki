@@ -56,6 +56,18 @@ Use Case: 2263-02 User logs in
 
 ***
 
+Use Case: 2263-03 User1 Logout.	
+	
+**GIVEN:**	User wishes to logout AND user is logged in
+**WHEN:**	User attempts to logout
+**THEN:**	User is sent to login and access to lists is removed
+	
+**GIVEN:**	User is logged out
+**WHEN:**	User attempts to logout
+**THEN:**	An error is displayed AND the program restarts (This should not be able to happen)
+
+***
+
 Use Case: 2263-04 User1 creates task with a name, priority, description, due date(default is today), a label(from a set?) and assigns it to a list(or project)
 
 **GIVEN:** User wishes to create task.<br>
@@ -78,6 +90,14 @@ Use Case: 2263-05 User adds a subtask
 **WHEN:** User clicks NewSubtask and enters information.<br>
 **THEN:** The user cancels the request.<br>
 **ANDTHEN:** The subtask is not created.<br>
+
+***
+
+Use Case: 2263-06 User1 Creates a sublist/ project of an existing list (Forming a tree).	
+	
+**GIVEN:**	User wishes to create sublist
+**WHEN:**	User requests a sublist and selects the existing lists
+**THEN:**	A sublist is created and displayed
 
 ***
 
@@ -110,6 +130,14 @@ Use Case: 2263-08 User adds a comment
 
 ***
 
+Use Case: 2263-09 User1 divides list into sections, adds title and description to section	
+	
+**GIVEN:**	User wishes to divide list into sections
+**WHEN:**	User requests new section and fills out info
+**THEN:**	System stores info and displays changes
+
+***
+
 Use Case: 2263-10  User1 moves item from one section in a list to another.
 
 **GIVEN:** User is in list and wishes to move an item from one section to another.<br>
@@ -135,6 +163,22 @@ Use Case: 2263-11 User archives a list
 **THEN:** The system seeks confirmation.<br>
 **ANDTHEN:** The user cancels.<br>
 **ANDTHEN:** The list is not archived.<br>
+
+***
+
+Use Case: 2263-12 User requests an archived list	
+	
+**GIVEN:**	User wishes for an archived list
+**WHEN:**	User requests an existing archived list
+**THEN:**	Archived list is displayed
+	
+**GIVEN:**	User wishes for an archived list
+**WHEN:**	User requests a nonexisting archived list
+**THEN:**	Error is displayed AND the user is asked to look for another list
+	
+**GIVEN:**	User wishes to unarchive a list
+**WHEN:**	User requests to unarchive a selected list
+**THEN:**	Archived list is unarchived
 
 ***
 
@@ -167,6 +211,18 @@ Use Case: 2263-14 User requests password reset
 **THEN:** The system asks for username and associated information.<br>
 **ANDWHEN:** The system rejects information provided.<br>
 **ANDTHEN:** The system Admin refuses to reset the password.<br>
+
+***
+
+Use Case: 2263-15 User1 searches	
+	
+**GIVEN:**	User wishes to find a lists and displays task, subtask, list, section of task and list, project, or label
+**WHEN:**	User requests a search of an existing task, subtask, list, section of task and list, project, or label
+**THEN:**	The matches are displayed
+	
+**GIVEN:**	User wishes to find a lists and displays task, subtask, list, section of task and list, project, or label
+**WHEN:**	User requests a search of a non existing task, subtask, list, section of task and list, project, or label
+**THEN:**	System says that nothing was found matching that query
 
 ***
 
