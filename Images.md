@@ -1,1 +1,2 @@
-![use case diagram image](https://github.com/madson812/hello-world/blob/master/Use%20Cases%20CS%202263.png "our use case diagram!")
+![Use Case Diagram Image](https://github.com/madson812/hello-world/blob/master/Use%20Cases%20CS%202263.png "our use case diagram!")
+![UML Class Diagram](https://raw.githubusercontent.com/Flying-by-the-seat-of-our-pants/Group-Project/main/Images/UML%20Class%20Diagram%20Tutorial%20for%20FlyingByTheSeatOfOurPants.png)
