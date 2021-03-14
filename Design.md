@@ -2,7 +2,7 @@
 
 ## Sequence Diagram 01: User1 -> Register
 
-![alt text](./Images/SD01.PNG "Sequence Diagram 01")
+![Sequence Diagram 01](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD01.png "Sequence Diagram 01")
 ***
 ## Sequence Diagram 04: User1 -> Creates Task
 
