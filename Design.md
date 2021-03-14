@@ -6,31 +6,31 @@
 ***
 ## Sequence Diagram 04: User1 -> Creates Task
 
-![alt text](./Images/SD04.PNG "Sequence Diagram 04")
+![Sequence Diagram 04]https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD04.png "Sequence Diagram 04")
 ***
 ## Sequence Diagram 07: User1 -> Creates a List
 
-![alt text](./Images/SD07.PNG "Sequence Diagram 07")
+![Sequence Diagram 07](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD07.png "Sequence Diagram 07")
 ***
 ## Sequence Diagram 08: User1 -> Adds Comment to Existing List
 
-![alt text](./Images/SD08.PNG "Sequence Diagram 08")
+![Sequence Diagram 08]https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD08.png "Sequence Diagram 08")
 ***
 ## Sequence Diagram 10: User1 -> Moves Task from One Section to Another In a List
 
-![alt text](./Images/SD10.PNG "Sequence Diagram 10")
+![Sequence Diagram 10](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD10.png "Sequence Diagram 10")
 ***
 ## Sequence Diagram 13: Admin -> Login
 
-![alt text](./Images/SD13.PNG "Sequence Diagram 13")
+![Sequence Diagram 13](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD13.png "Sequence Diagram 13")
 ***
 ## Sequence Diagram 14: Admin -> Resets User1's Password
 
-![alt text](./Images/SD14.PNG "Sequence Diagram 14")
+![Sequence Diagram 14](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD14.png "Sequence Diagram 14")
 ***
 ## Sequence Diagram 16: User1 -> Filters a List
 
-![alt text](./Images/SD16.PNG "Sequence Diagram 16")
+![Sequence Diagram 16](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD16.png "Sequence Diagram 16")
 ***
 # Implementation Class Diagram
 
