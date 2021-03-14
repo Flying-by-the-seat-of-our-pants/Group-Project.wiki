@@ -34,5 +34,6 @@
 ***
 # Implementation Class Diagram
 
+![UML Class Diagram](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/Images/UML%20Class%20Diagram%20Tutorial%20for%20FlyingByTheSeatOfOurPants.png?raw=true)
 
 # UI Design 
