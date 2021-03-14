@@ -6,7 +6,7 @@
 ***
 ## Sequence Diagram 04: User1 -> Creates Task
 
-![Sequence Diagram 04]https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD04.png "Sequence Diagram 04")
+![Sequence Diagram 04](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD04.png "Sequence Diagram 04")
 ***
 ## Sequence Diagram 07: User1 -> Creates a List
 
@@ -14,7 +14,7 @@
 ***
 ## Sequence Diagram 08: User1 -> Adds Comment to Existing List
 
-![Sequence Diagram 08]https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD08.png "Sequence Diagram 08")
+![Sequence Diagram 08](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/SD08.png "Sequence Diagram 08")
 ***
 ## Sequence Diagram 10: User1 -> Moves Task from One Section to Another In a List
 
