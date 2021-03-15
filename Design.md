@@ -38,4 +38,3 @@
 
 # UI Design 
 
-![Screenshot Admin Control](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/Screenshot Admin Control.png "Screenshot Admin Control")
