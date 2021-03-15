@@ -41,22 +41,22 @@
 
 #Admin Control
 ![Admin Control](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/AdminControl.png "Admin Control")
-
+***
 #Entry Point
 ![Entry Point](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/EntryPoint.png "Entry Point")
-
+***
 #List and Task Manager
 ![List and Task Manager](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/ListandTaskManager.png "ListandTaskManager")
-
+***
 #Login
 ![Login](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/Login.png "Login")
-
+***
 #New List
 ![New List](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/NewList.png "New List")
-
+***
 #New Task
 ![New Task](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/NewTask.png "New Task")
-
+***
 #New User
 ![New User](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/NewUser.png "New User")
 
