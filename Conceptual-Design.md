@@ -7,4 +7,4 @@ Some Points:
 * The catalog represents the system and it's Main class
 * createRequest() allows the user to request a password change or any other account credentials change   
   
-![UML Class Diagram](hhttps://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/UML%20Class%20Diagram%20Tutorial%20for%20FlyingByTheSeatOfOurPants%20(1).png)
+![UML Class Diagram](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/UML%20Class%20Diagram%20Tutorial%20for%20FlyingByTheSeatOfOurPants%20(1).png)
