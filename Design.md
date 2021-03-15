@@ -36,5 +36,19 @@
 
 ![UML Class Diagram](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/UML%20Class%20Diagram%20Tutorial%20for%20FlyingByTheSeatOfOurPants%20(1).png)
 
-# UI Design 
+# UI Design
+
+![Admin Control](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/AdminControl.png "Admin Control")
+
+![Entry Point](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/EntryPoint.png "Entry Point")
+
+![List and Task Manager](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/ListandTaskManager.png "ListandTaskManager")
+
+![Login](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/Login.png "Login")
+
+![New List](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/NewList.png "New List")
+
+![New Task](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/NewTask.png "New Task")
+
+![New User](https://github.com/Flying-by-the-seat-of-our-pants/Group-Project/blob/main/dave_imgs/NewUser.png "New User")
 
